@@ -1,0 +1,6 @@
+# Тестовые email-адреса для проверки
+user@gmail.com
+test@nonexistent-domain-xyz123abc.com
+info@example.com
+admin@yahoo.com
+someone@outlook.com
